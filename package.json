@@ -16,7 +16,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^6.0.1",
+    "@stylistic/eslint-plugin": "^6.1.0",
     "@types/hotwired__turbo": "^8.0.16",
     "@types/node": "^26.6.6",
     "@types/rails__actioncable": "^8.0.3",
@@ -27,7 +27,7 @@
     "esbuild": "^0.28.2",
     "eslint": "^10.15.0",
     "eslint-find-rules": "^5.0.0",
-    "eslint-import-resolver-typescript": "^4.4.5",
+    "eslint-import-resolver-typescript": "^4.4.6",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-perfectionist": "^5.14.0",
     "globals": "^17.14.0",
