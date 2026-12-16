@@ -11,3 +11,6 @@ application.register("dialog", DialogController);
 
 import HotkeysController from "./hotkeys_controller";
 application.register("hotkeys", HotkeysController);
+
+import PushNotificationsController from "./push_notifications_controller";
+application.register("push-notifications", PushNotificationsController);

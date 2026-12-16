@@ -26,7 +26,16 @@ module Views
           end
         end
 
+        push_notification_toggle
         a(href: remove_account_path) { "Delete Account" }
+      end
+
+      private
+
+      def push_notification_toggle
+        return unless PushSubscription.enabled?
+
+        render(Components::PushNotificationToggle.new)
       end
     end
   end
