@@ -25,6 +25,7 @@ gem "solid_queue"
 gem "stimulus-rails"
 gem "strong_migrations"
 gem "turbo-rails"
+gem "web-push"
 
 group :development, :test do
   gem "bundler-audit", require: false

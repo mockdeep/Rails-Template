@@ -18,6 +18,7 @@ require_relative "support/helpers"
 require_relative "support/matchers"
 require_relative "support/mocks"
 require_relative "support/shoulda_matchers"
+require_relative "support/web_push"
 require_relative "support/webmock"
 
 ActiveRecord::Migration.maintain_test_schema!
