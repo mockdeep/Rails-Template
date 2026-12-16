@@ -35,6 +35,9 @@ module YourAppNameHere
     # it doesn't need HTTP basic auth.
     config.mission_control.jobs.http_basic_auth_enabled = false
 
+    # Turned on in production. See config/environments/production.rb.
+    config.x.service_worker = false
+
     extra_paths = [
       Rails.root.join("app/models/nulls"),
       Rails.root.join("lib/route_constraints"),
